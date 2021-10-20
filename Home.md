@@ -1,8 +1,8 @@
 # Welcome to the wiki of theRankShop!
 
 ### Pages
-- [Rank setup]()
-- [Command setup]()
-- [Developer API]() (add your own Rank-Plugin)
+- [Command setup](https://github.com/supercrafter333/theRankShop/wiki/Command-setup)
+- [Developer API](https://github.com/supercrafter333/theRankShop/wiki/Developer-API) (add your own/a custom Rank-Plugin)
+- [Rank setup](https://github.com/supercrafter333/theRankShop/wiki/Rank-setup)
 
 That's it ;)
