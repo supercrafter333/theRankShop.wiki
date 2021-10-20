@@ -14,6 +14,6 @@ Master:
 ```
 In this example the rank-name is `Master`, the uiTitle (aka FormTitle) is `{rank} Rank{line}Price: {price}` (output: `Master Rank\nPrice: 300`, don't write that in your setup file), the description is `A very cool and fresh rank.` and the price is `300`.
 
-I hope that this page help's you :)
+I hope that this page can help you :)
 
 Enjoy theRankShop!
